@@ -101,7 +101,7 @@ export default function Board() {
               key={cIdx}
               className="flex flex-col justify-around gap-4 lg:gap-8"
             >
-              {category.map((_, qIdx) => {
+              {category.map((q, qIdx) => {
                 const id = [cIdx, qIdx];
                 const disabled = isQuestionCompleted(cIdx, qIdx);
                 const active =
@@ -113,7 +113,7 @@ export default function Board() {
                     key={id.toString()}
                     layoutId={id.toString()}
                     transition={expandTransition}
-                    points={(qIdx + 1) * 100 * (currentBoard + 1)}
+                    points={q.points ?? (qIdx + 1) * 100 * (currentBoard + 1)}
                     expanded={expanded}
                     active={active}
                     disabled={disabled}

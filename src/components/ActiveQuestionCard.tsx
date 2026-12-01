@@ -36,10 +36,10 @@ export function ActiveQuestionCard({
   const currentBoard = useBoardStore((state) => state.currentBoard);
   const [showing, setShowing] = useState<Showable>("points");
   const [timerShown, setTimerShown] = useState(false);
-  const points = (qId[1] + 1) * 100 * (currentBoard + 1);
 
   let show: string = "";
   const q = QUESTIONS[currentBoard][qId[0]][qId[1]];
+  const points = q.points ?? (qId[1] + 1) * 100 * (currentBoard + 1);
 
   const isQuestionImg = isImageUrl(q.prompt);
   const isAnswerImg = isImageUrl(q.answer);

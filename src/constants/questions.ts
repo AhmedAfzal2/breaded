@@ -1,136 +1,119 @@
 export type Question = {
   prompt: string; // can be img url
   answer: string; // can be img url
-  points?: string;
+  points?: number;
 };
 
 export const CATEGORIES: string[][] = [
-  ["Movie Quotes", "Corporate", "Palindromes", "Politics", "Afzal"],
-  [
-    "Empires",
-    "Words in 'Inbreads'",
-    "Before and After",
-    "Doctor",
-    "Complexity",
-  ],
+  ["Texters", "Words in 'Weddings'", "Paintings", "Formula 1", "Astral"],
+  ["Before and After", "Animals", "Spill the Tea", "Logos", "'K' in Science"],
 ];
 
 export const QUESTIONS: Question[][][] = [
   [
     [
       {
-        prompt: "With great power comes great responsibility",
-        answer: "Spider-Man (2002)",
+        prompt: "/qImages/t1q.png",
+        answer: "/qImages/t1a.png",
       },
       {
-        prompt: "I'm gonna make him an offer he can't refuse",
-        answer: "The Godfather (1972)",
+        prompt: "/qImages/t2q.png",
+        answer: "/qImages/t2a.png",
       },
       {
-        prompt: "Hello there",
-        answer: "Star Wars: Episode III - Revenge of the Sith (2005)",
+        prompt: "/qImages/t3q.png",
+        answer: "/qImages/t3a.png",
       },
       {
-        prompt:
-          "If God is all powerful, He cannot be all good. And if He is all good, then He cannot be all powerful. And neither can you be",
-        answer: "Batman v Superman: Dawn of Justice (2016)",
+        prompt: "/qImages/t4q.png",
+        answer: "/qImages/t4a.png",
       },
       {
-        prompt: "You're like my own personal brand of heroin",
-        answer: "Twilight (2008)",
-      },
-    ],
-    [
-      {
-        prompt: "This is currently the highest-valued company in the world",
-        answer: "Nvidia",
-      },
-      {
-        prompt: "Current CEO of Amazon",
-        answer: "Andy Jassy",
-      },
-      {
-        prompt:
-          "These are 4 of 6 major companies that Elon Musk owns major shares in",
-        answer: "SpaceX, Tesla, Neuralink, The Boring Company, X, xAI",
-      },
-      {
-        prompt:
-          "Co-founder of Apple who engineered the first computer boards while his partner, Steve Jobs, marketed them",
-        answer: "Steve Wozniak",
-      },
-      {
-        prompt:
-          "The Mercedes-AMG Petronas Formula One Team is owned by four entities. Name three",
-        answer: "INEOS, Toto Wolff, Mercedes-Benz Group, George Kurtz",
-      },
-    ],
-    [
-      {
-        prompt: "This is the sensory organ responsible for vision",
-        answer: "Eye",
-      },
-      {
-        prompt:
-          "This is an object detection system used to determine the range, angle, and speed of objects",
-        answer: "Radar",
-      },
-      {
-        prompt: "This is a light and fluffy flatbread",
-        answer: "Naan",
-      },
-
-      {
-        prompt:
-          "This word describes both an anatomical muscle group in the shoulder and a mechanical component",
-        answer: "Rotator",
-      },
-      {
-        prompt:
-          "This was the crime of murdering someone in a secret manner in medieval English law",
-        answer: "Murdrum",
+        prompt: "/qImages/t5q.png",
+        answer: "/qImages/t5a.png",
       },
     ],
     [
       {
         prompt:
-          "This figure is known as the 'father of Pakistan's atomic weapon program'",
-        answer: "Abdul Qadeer Khan",
+          "In a famous advertising slogan, this energy drink 'gives you _____'",
+        answer: "Wings",
       },
       {
         prompt:
-          "The current de facto ruler of Saudi Arabia, who shares initials with the FIA's president",
-        answer: "Crown Prince Mohammed bin Salman",
+          "This is the craft of fastening pieces of textiles together using a needle and thread",
+        answer: "Sewing",
       },
       {
         prompt:
-          "This famous singer has had tense relations with Donald Trump, with her music recently being removed from some White House social media videos",
-        answer: "Taylor Swift",
+          "This simple machine features a triangular shape that tapers from a wide base to a thin edge",
+        answer: "Wedge",
       },
       {
         prompt:
-          "The assassination of this Austro-Hungarian individual led to World War I",
-        answer: "Archduke Franz Ferdinand",
+          "This adjective describes something that has been slightly burned along its edges",
+        answer: "Singed",
       },
       {
-        prompt: "These two US presidents have served two non-consecutive terms",
-        answer: "Grover Cleveland & Donald Trump",
+        prompt:
+          "This term refers to an intentional plan or arrangement of visual and structural elements created to fulfill a specific purpose",
+        answer: "Design",
       },
     ],
     [
       {
-        prompt: "He attempts to hide his visits to this facility",
-        answer: "Gym",
+        prompt: "/qImages/p1.jpg",
+        answer: "Mona Lisa",
       },
-      { prompt: "He has had this many long term crushes", answer: "2" },
       {
-        prompt: "This is his full name",
-        answer: "Ahmed Muhammad Afzal AbdulSattar",
+        prompt: "/qImages/p2.webp",
+        answer: "The Starry Night",
       },
-      { prompt: "This is his first room number in NUST", answer: "345" },
       {
-        prompt: "This is the name of his Jeddah school (__-____)",
-        answer: "Al Waha",
+        prompt: "/qImages/p3.jpg",
+        answer: "The Last Supper",
+      },
+      {
+        prompt: "/qImages/p4.jpg",
+        answer: "Girl with a Pearl Earring",
+      },
+      {
+        prompt: "/qImages/p5.jpg",
+        answer: "Arz-O-Samawat",
+      },
+    ],
+    [
+      { prompt: "Water", answer: "H²O" },
+      { prompt: "Baking soda", answer: "NaHCO³ (Sodium Bicarbonate)" },
+      { prompt: "Limestone", answer: "CaCO³ (Calcium Carbonate)" },
+      { prompt: "Sand/Quartz", answer: "SiO² (Silicon Dioxide)" },
+      { prompt: "Vinegar", answer: "CH³COOH or C²H⁴O² (Acetic Acid)" },
+    ],
+    [
+      {
+        prompt:
+          "This planet spins on its side due to its abnormal tilt of 98 degrees",
+        answer: "Uranus",
+      },
+      {
+        prompt:
+          "This naked-eye star could supernova at any moment, causing it to shine as bright as a full moon",
+        answer: "Betelgeuse",
+      },
+      {
+        prompt:
+          'This satellite galaxy of the Milky Way is currently being stripped of its gas by our own galaxy, creating a trail known as the "Magellanic Stream"',
+        answer: "Small Magellanic Cloud or Large Magellanic Cloud",
+      },
+      {
+        prompt:
+          "The Veil nebula is an example of this type of nebula, formed through the gas blown out by a star explosion",
+        answer: "Supernova Remnant",
+      },
+      {
+        prompt:
+          "The supercluster our galaxy belongs to, with ~100000 other galaxies",
+        answer: "Laniakea",
       },
     ],
   ],
@@ -138,133 +121,109 @@ export const QUESTIONS: Question[][][] = [
     [
       {
         prompt:
-          "Spread the Macedonian empire across three continents before unexpectedly dying, leading to its fall",
-        answer: "Alexander the Great",
+          "This inbread member is a simple loose piece of cloth worn over the shoulders, upper body, head, or arms for warmth",
+        answer: "Danishawl",
+      },
+      {
+        prompt: "This flat, usually green, plant organ is an inbread member",
+        answer: "LeAfzal",
       },
       {
         prompt:
-          "Founded the largest contiguous land empire by unifying Northeast Asia and launching vast military conquests across Eurasia",
-        answer: "Genghis Khan",
+          "This American aerospace manufacturer founded by Elon Musk is a Marvel superhero team",
+        answer: "SpaceX-Men",
       },
       {
         prompt:
-          "Laid the foundations for the Roman Empire, whose first emperor was his adopted great-nephew",
-        answer: "Julius Caesar",
+          "This term used to describe an unsaturated hydrocarbon that contains at least one carbon–carbon double bond is a global manufacturer of batteries and lighting products",
+        answer: "AlkEnergizer",
       },
       {
         prompt:
-          "Ruled during the peak height and expansion of the British Empire, symbolizing a dominant era of industrialization",
-        answer: "Queen Victoria",
-      },
-      {
-        prompt:
-          "Ruled during the peak of the Ottoman Empire and had the longest reign of any sultan",
-        answer: "Suleiman the Magnificent",
+          "This American multinational digital communications technology conglomerate and the global technology leader in networking hardware is an appliance used to lower temperatures using evaporation",
+        answer: "CISCOoler",
       },
     ],
     [
       {
         prompt:
-          "A staple food made from a dough of flour and water, usually baked",
-        answer: "Bread",
-      },
-      {
-        prompt: "A high-concentration solution of salt and water",
-        answer: "Brine",
+          "This sea creature can generate a high-shock discharge of up to 600 volts",
+        answer: "Electric Eel",
       },
       {
         prompt:
-          "A term used to describe a person exceptionally dedicated to intellectual pursuits, often used derogatorily",
-        answer: "Nerd",
+          "Due to its distributed brain and ability to edit its own RNA, this cephalopod is often considered the most alien animal on Earth",
+        answer: "Octopus",
       },
       {
         prompt:
-          "A vertical panel located on the left or right side of an application, typically holding navigation links",
-        answer: "Sidebar",
+          "This animal is famous for producing distinctive cube-shaped poop",
+        answer: "Wombat",
       },
       {
-        prompt: "The king at the end of the hit fantasy show Game of Thrones",
-        answer: "Bran",
+        prompt:
+          "Responsible for hundreds of thousands of deaths yearly, these animals are statistically the deadliest animals to humans",
+        answer: "Mosquitoes",
+      },
+      {
+        prompt:
+          "Clocked at speeds over 60 mph, this creature is considered the fastest marine animal",
+        answer: "Sailfish",
+      },
+    ],
+    [
+      { prompt: "وقت الشاي", answer: "Arabic" },
+      { prompt: "د چای وخت", answer: "Pashto" },
+      { prompt: "La hora del té", answer: "Spanish" },
+      { prompt: "Teezeit", answer: "German" },
+      { prompt: "Hora theae", answer: "Latin" },
+    ],
+    [
+      {
+        prompt: "/qImages/l1.png",
+        answer: "PTCL",
+      },
+      {
+        prompt: "/qImages/l2.png",
+        answer: "Vyro",
+      },
+      {
+        prompt: "/qImages/l3.png",
+        answer: "Askari Bank",
+      },
+      {
+        prompt: "/qImages/l4.png",
+        answer: "Civil Air Aviation",
+      },
+      {
+        prompt: "/qImages/l5.png",
+        answer: "Pakistan Steel Mills",
       },
     ],
     [
       {
-        prompt:
-          "This inbread member is a round or oval object often used for sports",
-        answer: "Ushball",
+        prompt: "This type of energy is related to an object's motion",
+        answer: "Kinetic Energy",
       },
       {
         prompt:
-          "This typically plastic bag used for carrying purchases is an adjective used to describe being entirely without flaw, fault, or defect",
-        answer: "Shopperfect",
+          "This spherical region of the outer solar system contains a vast population of icy celestial bodies known as ice dwarfs",
+        answer: "Kuiper Belt",
       },
       {
         prompt:
-          "This term referring to a giant global network that connects millions of devices together is a major subscription-based TV show host",
-        answer: "Internetflix",
+          "This is the Neo-Latin name for potassium from which the element derives its chemical symbol",
+        answer: "Kalium",
       },
       {
         prompt:
-          "This electronic device used to talk at a distance relates to sounds of human speech and how they are represented with symbols",
-        answer: "Telephonetic",
+          "This innermost electron shell represents the first principal energy level surrounding an atomic nucleus",
+        answer: "K-shell",
       },
       {
         prompt:
-          "This inbread member is a traditional double-reed wind musical instrument from South Asia",
-        answer: "Anooshehnai",
-      },
-    ],
-    [
-      {
-        prompt: "Powerhouse",
-        answer: "Mitochondria",
-      },
-      {
-        prompt:
-          "This hormone produced by the pancreas lowers blood glucose levels",
-        answer: "Insulin",
-      },
-      {
-        prompt:
-          "This is the term for the movement of water molecules across a semipermeable membrane from an area of low solute concentration to high solute concentration",
-        answer: "Osmosis",
-      },
-      {
-        prompt:
-          "This molecule, often called the 'energy currency' of the cell, stores and transfers energy",
-        answer: "ATP",
-      },
-      {
-        prompt:
-          "This enzyme unravels the double helix by breaking the hydrogen bonds between complementary base pairs during DNA replication",
-        answer: "DNA helicase",
-      },
-    ],
-    [
-      {
-        prompt:
-          "This device applies a flow of electrons through a conducting filament, resulting in an emission of photons in the visible light spectrum",
-        answer: "Light bulb",
-      },
-      {
-        prompt:
-          "This electro-acoustic device agitates the surrounding atmosphere via the Lorentz force",
-        answer: "Speaker",
-      },
-      {
-        prompt:
-          "This is a multi-strand capillary absorbent matrix on an axial wooden vector",
-        answer: "Mop",
-      },
-      {
-        prompt:
-          "This coherent electromagnetic emission resonator leverages quantum electronic transitions to trigger emission of matching energy photons",
-        answer: "Laser pointer",
-      },
-      {
-        prompt:
-          "This force amplification device operates manually via a hemispherical elastomeric container anchored to a rigid wooden handle; upon compression against a surface, trapped air is expelled, creating alternating pressure differentials",
-        answer: "Toilet plunger",
+          "This term describes a complete set of chromosomes arranged in an organized visual profile",
+        answer: "Karyotype",
       },
     ],
   ],

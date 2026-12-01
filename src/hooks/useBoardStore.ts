@@ -36,7 +36,7 @@ function createBoosted() {
   const boosted: number[][] = Array.from({ length: NUM_BOARDS });
   for (let i = 0; i < NUM_BOARDS; i++)
     boosted[i] = [
-      randomInt(0, NUM_CATEGORIES - 1),
+      randomInt(0, NUM_CATEGORIES - (i === 0 ? 2 : 1)),
       randomInt(1, NUM_QUESTIONS - 1),
     ];
 
